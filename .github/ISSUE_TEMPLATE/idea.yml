@@ -1,0 +1,14 @@
+name: An idea
+description: Something the browser should do
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to get done?
+      description: The task, not the button. That helps us find the simplest way.
+    validations: { required: true }
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
